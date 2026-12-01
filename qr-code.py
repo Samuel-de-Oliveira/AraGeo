@@ -2,13 +2,16 @@
 # USAGE: python qr-code.py "[Link of the solid]" [Image name]
 
 import qrcode
+from qrcode.image.styledpil import StyledPilImage
+from qrcode.image.styles.moduledrawers.pil import RoundedModuleDrawer
+
 import sys
 import os
 
 args: list = sys.argv[1:]
-if not args:
+if len(args) <= 1:
     print(
-        "No arguments...",
+        "There isn't enough arguments...",
         '\n\033[33;1mUSAGE:\033[m python qr-code.py "[Link of the solid]" [Image name]',
     )
     sys.exit()
@@ -28,10 +31,13 @@ if __name__ == "__main__":
 
     # Set Color
     img = qr.make_image(
+        image_factory=StyledPilImage,
+        module_drawer=RoundedModuleDrawer(radius_ratio=0.6),
+        eye_drawer=RoundedModuleDrawer(radius_ratio=1.0),
         fill_color="black",
         back_color="white",
     )
 
     # Create QR Code directory
     os.makedirs("qr-codes", exist_ok=True)
-    img.save(f"qr-codes/{args[1]}.png")
+    img.save(f"qr-codes/{args[1]}.svg")
