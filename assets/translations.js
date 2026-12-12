@@ -97,7 +97,7 @@ export const SOLIDS_PT_BR = {
 
 // TODO:
 // Definitions
-DEF_EN = {
+export const DEF_EN = {
   Cube: "A regular polihedron with six congruent square faces.",
   Cylinder: "",
   Sphere: "",
@@ -106,7 +106,7 @@ DEF_EN = {
   Cobblestone: "",
 };
 
-DEF_FR = {
+export const DEF_FR = {
   Cube: "Um poliedro regular composto por seis faces quadradas congruentes.",
   Cylinder: "",
   Sphere: "",
@@ -115,7 +115,7 @@ DEF_FR = {
   Cobblestone: "",
 };
 
-DEF_PT_BR = {
+export const DEF_PT_BR = {
   Cube: "Un polyèdre régulier constitué de six faces carrées congruentes.",
   Cylinder: "",
   Sphere: "",
