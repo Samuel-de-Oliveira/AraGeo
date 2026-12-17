@@ -3,8 +3,6 @@
  *  Translation file
  */
 
-// TODO: Add the translations for the solids definitions
-
 import * as info from "./information.js";
 
 // English
@@ -96,32 +94,32 @@ export const SOLIDS_PT_BR = {
 };
 
 // TODO:
-// Definitions
+// Definitions for all elements
 export const DEF_EN = {
   Cube: "A regular polihedron with six congruent square faces.",
   Cylinder: "",
   Sphere: "",
-  RegularTetrahedron: "",
-  RegularDodecahedron: "",
-  Cobblestone: "",
+  RegularTetrahedron: "A regular polihedron with four congruent triangle faces",
+  RegularDodecahedron: "A recular polihedron with twelve congruent pentagon faces",
+  Cobblestone: "A polihedron with six perpendicular rectangle faces",
 };
 
 export const DEF_FR = {
-  Cube: "Um poliedro regular composto por seis faces quadradas congruentes.",
-  Cylinder: "",
-  Sphere: "",
-  RegularTetrahedron: "",
-  RegularDodecahedron: "",
-  Cobblestone: "",
-};
-
-export const DEF_PT_BR = {
   Cube: "Un polyèdre régulier constitué de six faces carrées congruentes.",
   Cylinder: "",
   Sphere: "",
-  RegularTetrahedron: "",
-  RegularDodecahedron: "",
-  Cobblestone: "",
+  RegularTetrahedron: "Un polyèdre régulier constitué de quatre faces triangulaires congruentes",
+  RegularDodecahedron: "Un polyèdre régulier constitué de douze faces pentagonaux congruentes",
+  Cobblestone: "Um polyèdre régulier constitué de douze faces ", // TODO: fix this line
+};
+
+export const DEF_PT_BR = {
+  Cube: "Um poliedro regular composto por seis faces quadradas congruentes.",
+  Cylinder: "",
+  Sphere: "",
+  RegularTetrahedron: "Um polieadro regular composto por quatro faces triangulares congruentes",
+  RegularDodecahedron: "Um poliedro regular composto por doze faces pentagonais congruentes",
+  Cobblestone: "Um polieadro que possui seis faces retangulares perpendiculares entre suas adjacentes",
 };
 //////////////
 
@@ -131,20 +129,23 @@ export const DEF_PT_BR = {
 export const lang = navigator.language;
 export var solid_translate = {};
 export var translate = {};
-export var definitions = {}; // TODO: Add transaltions for solid definitions
+export var definitions = {};
 
 if (["en", "en-us"].includes(lang.toLowerCase())) {
   // English
   solid_translate = SOLIDS_EN;
   translate = EN;
+  definitions = DEF_EN;
 } else if (["fr", "fr-fr"].includes(lang.toLowerCase())) {
   // Français
   solid_translate = SOLIDS_FR;
   translate = FR;
+  definitions = DEF_FR;
 } else if (["pt", "pt-br", "pt-pt"].includes(lang.toLowerCase())) {
   // Português
   solid_translate = SOLIDS_PT_BR;
   translate = PT_BR;
+  definitions = DEF_PT_BR;
 } else {
   // In case of no translations avalible
   solid_translate = SOLIDS_EN;

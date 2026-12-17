@@ -8,13 +8,15 @@
 
 import * as translation from "./translations.js";
 
+// TODO: Include translations for the page
+
 export function renderCube(Solid) {
   const realVolume = Number(Solid.side) ** 3;
   const realArea = (Number(Solid.side) ** 2) * 6;
 
   return `
   <p id="definition">
-    <b>${translation.translate["definition"]}</b> Poliedro regular composto por seis faces quadradas congruentes.
+    <b>${translation.translate["definition"]}</b> ${translation.definitions["Cube"]}
   </p>
 
   <ul>
