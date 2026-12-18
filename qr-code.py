@@ -1,6 +1,7 @@
 # QR Code Generator!
 # USAGE: python qr-code.py "[Link of the solid]" [Image name]
 
+# QRCode python module
 import qrcode
 from qrcode.image.styledpil import StyledPilImage
 from qrcode.image.styles.moduledrawers.pil import RoundedModuleDrawer
@@ -8,14 +9,17 @@ from qrcode.image.styles.moduledrawers.pil import RoundedModuleDrawer
 import sys
 import os
 
-args: list = sys.argv[1:]
-if len(args) <= 1:
+args: list = sys.argv[1:] # Arguments
+if not len(args) >= 2:
+    # Error message in case of no arguments.
+    # The program needs the complete 2 arguments to work
     print(
         "There isn't enough arguments...",
         '\n\033[33;1mUSAGE:\033[m python qr-code.py "[Link of the solid]" [Image name]',
     )
     sys.exit()
 
+# Main
 if __name__ == "__main__":
     # Start QR Code
     qr = qrcode.QRCode(
