@@ -19,4 +19,4 @@ echo(
 
 // Setup
 color(solid_color)
-cube([sideX, sideY, sideZ], true);
+cube([sideX, sideY, sideZ], center=true);

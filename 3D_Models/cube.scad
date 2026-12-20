@@ -7,8 +7,8 @@ solid_color = "gray";
 //////////////////////
 
 // Message
-echo("Setting up cube model with", side, "millimeters");
+echo("Setting up cube model with", side^3, "cubic millimeters");
 
 // Setup
-color(cube_color)
-cube([side, side, side], true);
+color(solid_color)
+cube([side, side, side], center=true);
