@@ -2,7 +2,8 @@
 include <units.scad>
 
 // sphere parameters: //
-radius = cm(2);
+$fn = 250; // resolution
+radius = cm(5);
 solid_color = "gray";
 //////////////////////
 
@@ -15,4 +16,4 @@ echo(
 
 // Setup
 color(solid_color)
-sphere(r=radius, center=true);
+sphere(r=radius, center=false);

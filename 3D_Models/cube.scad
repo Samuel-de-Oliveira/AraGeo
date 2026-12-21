@@ -2,6 +2,7 @@
 include <units.scad>
 
 // Cube parameters: //
+$fn = 10; // Resolution
 side = cm(6);
 solid_color = "gray";
 //////////////////////

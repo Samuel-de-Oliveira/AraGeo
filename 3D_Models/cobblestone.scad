@@ -2,6 +2,7 @@
 include <units.scad>
 
 // Cobblestone parameters: //
+$fn = 10; // resolution
 sideX = cm(5); 
 sideY = cm(8); 
 sideZ = cm(3);

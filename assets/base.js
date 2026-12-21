@@ -5,6 +5,8 @@
  *
  */
 
+// TODO: Include a Javascript library for OpenSCAD rendering in web
+
 import * as solids from "./solids.js";
 import * as tools from "./tools.js";
 import * as info from "./information.js";
