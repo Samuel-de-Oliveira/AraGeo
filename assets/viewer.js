@@ -42,7 +42,7 @@ let material = new THREE.MeshStandardMaterial({
 //// Render Solids ////
 export let geometry;
 const solid = params.get("solid");
-const side  = params.get("side");
+const side  = Number(params.get("side"));
 
 console.log(solid, side);
 
@@ -51,8 +51,14 @@ switch (solid) {
   case "Cube":
     geometry = new THREE.BoxGeometry(side, side, side);
     break;
+
+  // Error
+  default:
+    console.error("Oh no! The solid isn't avalible: ", solid);
+    break;
 }
 
+console.log("Geometria:", geometry);
 const solid_3D = new THREE.Mesh(geometry, material);
 scene.add(solid_3D);
 ////////////////////////
