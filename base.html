@@ -14,7 +14,7 @@
           "three": "https://cdn.jsdelivr.net/npm/three@0.167.0/build/three.module.js",
           "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.167.0/examples/jsm/"
         }
-      };
+      }
     </script>
     <script type="module" src="assets/base.js" defer></script>
     <script type="module" src="assets/viewer.js" defer></script>
@@ -24,7 +24,10 @@
       <button id="read"></button>
       <h1 id="solid-name"></h1>
     </header>
-    <main id="solid-info"></main>
+    <main>
+      <div id="solid-info"></div>
+      <div id="viewer"></div>
+    </main>
     <footer>
       <sub id="credit"></sub><br>
       <sub id="version"></sub>

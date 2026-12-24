@@ -11,6 +11,7 @@ import * as solids from "./solids.js";
 import * as tools from "./tools.js";
 import * as info from "./information.js";
 import * as translation from "./translations.js";
+import * as viewer from "./viewer.js";
 
 //// MathJax Acessibility Config ////
 window.MathJax = {
