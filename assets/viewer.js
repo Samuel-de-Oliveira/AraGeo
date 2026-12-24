@@ -63,6 +63,16 @@ const solid_3D = new THREE.Mesh(geometry, material);
 scene.add(solid_3D);
 ////////////////////////
 
+// Add lights, for a easy solid view //
+// Lighting
+const ambientLight = new THREE.AmbientLight(0xffffff, 1);
+scene.add(ambientLight);
+
+const directionalLight = new THREE.DirectionalLight(0xffffff, 2);
+directionalLight.position.set(5, 10, 7);
+scene.add(directionalLight);
+///////////////////////////////////////
+
 export function animate() {
   requestAnimationFrame(animate);
 
