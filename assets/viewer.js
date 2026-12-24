@@ -1,6 +1,9 @@
 import * as THREE from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 
+// Search params //
+const params = new URLSearchParams(window.location.search);
+
 // Container and scene //
 export const container = document.getElementById("viewer");
 export const scene = new THREE.Scene();
@@ -29,18 +32,30 @@ const controls = new OrbitControls(
 );
 controls.enableDamping = true;
 
-// Render Solids
+// Solid Material
+let material = new THREE.MeshStandardMaterial({
+  color: 0xffeb3b,
+  roughness: 0.5,
+  metalness: 0.1,
+});
+
+//// Render Solids ////
 export let geometry;
-const solid = "Cube";
+const solid = params.get("solid");
+const side  = params.get("side");
+
+console.log(solid, side);
 
 switch (solid) {
+  // Cube
   case "Cube":
-    geometry = new THREE.BoxGeometry(6, 6, 6);
-    const material = new THREE.MeshNormalMaterial();
-    const cube = new THREE.Mesh(geometry, material);
-    scene.add(cube);
+    geometry = new THREE.BoxGeometry(side, side, side);
     break;
 }
+
+const solid_3D = new THREE.Mesh(geometry, material);
+scene.add(solid_3D);
+////////////////////////
 
 export function animate() {
   requestAnimationFrame(animate);
