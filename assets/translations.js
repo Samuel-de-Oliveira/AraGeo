@@ -77,7 +77,7 @@ export const SOLIDS_EN = {
 export const SOLIDS_FR = {
   Cube: "Cube",
   Cylinder: "Cylinder",
-  Sphere: "Sphère",
+  Sphere: "Boule",
   RegularTetrahedron: "Tétraèdre Régulier",
   RegularDodecahedron: "Dodécaèdre Régulier",
   Cobblestone: "parallélépipède",
@@ -96,30 +96,30 @@ export const SOLIDS_PT_BR = {
 // TODO:
 // Definitions for all elements
 export const DEF_EN = {
-  Cube: "A regular polihedron with six congruent square faces.",
-  Cylinder: "",
-  Sphere: "",
-  RegularTetrahedron: "A regular polihedron with four congruent triangle faces",
-  RegularDodecahedron: "A recular polihedron with twelve congruent pentagon faces",
-  Cobblestone: "A polihedron with six perpendicular rectangle faces",
+  Cube: "A regular polyhedron with six congruent square faces.",
+  Cylinder: "", // TODO: Add Later
+  Sphere: "A sphere is a three-dimensional geometric solid bounded by a spherical surface. Every point on its surface is at the same distance from a fixed point called the center, known as the radius.",
+  RegularTetrahedron: "A regular polyhedron with four congruent triangle faces.",
+  RegularDodecahedron: "A regular polyhedron with twelve congruent pentagon faces.",
+  Cobblestone: "A polihedron.", //TODO: Fix this line
 };
 
 export const DEF_FR = {
   Cube: "Un polyèdre régulier constitué de six faces carrées congruentes.",
-  Cylinder: "",
-  Sphere: "",
-  RegularTetrahedron: "Un polyèdre régulier constitué de quatre faces triangulaires congruentes",
-  RegularDodecahedron: "Un polyèdre régulier constitué de douze faces pentagonaux congruentes",
+  Cylinder: "", // TODO: Add later
+  Sphere: "La boule est un solide géométrique tridimensionnel délimité par une surface sphérique. Tous les points de sa surface sont à la même distance d'un point fixe appelé centre, cette distance étant le rayon.",
+  RegularTetrahedron: "Un polyèdre régulier constitué de quatre faces triangulaires congruentes.",
+  RegularDodecahedron: "Un polyèdre régulier constitué de douze faces pentagonales congruentes.",
   Cobblestone: "Um polyèdre régulier constitué de douze faces ", // TODO: fix this line
 };
 
 export const DEF_PT_BR = {
   Cube: "Um poliedro regular composto por seis faces quadradas congruentes.",
-  Cylinder: "",
-  Sphere: "",
-  RegularTetrahedron: "Um polieadro regular composto por quatro faces triangulares congruentes",
-  RegularDodecahedron: "Um poliedro regular composto por doze faces pentagonais congruentes",
-  Cobblestone: "Um polieadro que possui seis faces retangulares perpendiculares entre suas adjacentes",
+  Cylinder: "Um poliedro do tipo prisma que possui sua base de forma circular.",
+  Sphere: "A esfera é um sólido geométrico tridimensional delimitado por uma superfície esférica. Todos os pontos de sua superfície estão à mesma distância de um ponto fixo denominado centro, chamada de raio.",
+  RegularTetrahedron: "Um poliedro regular composto por quatro faces triangulares congruentes.",
+  RegularDodecahedron: "Um poliedro regular composto por doze faces pentagonais congruentes.",
+  Cobblestone: "Um poliedro do tipo prisma que possui sua base de forma retangular.",
 };
 //////////////
 
@@ -150,4 +150,5 @@ if (["en", "en-us"].includes(lang.toLowerCase())) {
   // In case of no translations avalible
   solid_translate = SOLIDS_EN;
   translate = EN;
+  definitions = DEF_EN;
 }
