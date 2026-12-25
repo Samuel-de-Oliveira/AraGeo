@@ -32,17 +32,35 @@ const controls = new OrbitControls(
 );
 controls.enableDamping = true;
 
-// Solid Material
+//// Solid Material ////
+// TODO: Add a smart color system for the solids using the 
+// search params.
+// Color dictionary:
+let colors = {
+  yellow: 0xffeb3b,
+  red: 0xf01104,
+  blue: 0x05a0f6,
+  green: 0x05fa10,
+  purple: 0xfe02ff,
+  orange: 0xff7a05,
+  cyan: 0x10f0ae,
+  magenta: 0xff70aa, // fix
+};
+
 let material = new THREE.MeshStandardMaterial({
-  color: 0xffeb3b,
+  color: colors.yellow,
   roughness: 0.5,
   metalness: 0.1,
 });
+////////////////////////
 
 //// Render Solids ////
 export let geometry;
-const solid = params.get("solid");
-const side  = Number(params.get("side"));
+const solid  = params.get("solid");
+const side   = Number(params.get("side"));
+const sidex  = Number(params.get("sidex"));
+const sidey  = Number(params.get("sidey"));
+const sidez  = Number(params.get("sidez"));
 
 console.log(solid, side);
 
@@ -50,6 +68,10 @@ switch (solid) {
   // Cube
   case "Cube":
     geometry = new THREE.BoxGeometry(side, side, side);
+    break;
+
+  case "Cobblestone":
+    geometry = new THREE.BoxGeometry(sidex, sidey, sidez);
     break;
 
   // Error

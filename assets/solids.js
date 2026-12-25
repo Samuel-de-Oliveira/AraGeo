@@ -125,10 +125,10 @@ export function renderSphere(Solid) {
 }
 
 export function renderCobblestone(Solid) {
-  const realVolume = Solid.sideA * Solid.sideB * Solid.sideC;
-  const faceA = Solid.sideA * Solid.sideB;
-  const faceB = Solid.sideB * Solid.sideC;
-  const faceC = Solid.sideC * Solid.sideA;
+  const realVolume = Number(Solid.sidex) * Number(Solid.sidey) * Number(Solid.sidez);
+  const faceA = Number(Solid.sidex) * Number(Solid.sidey);
+  const faceB = Number(Solid.sidey) * Number(Solid.sidez);
+  const faceC = Number(Solid.sidez) * Number(Solid.sidex);
   const realArea = 2 * faceA + 2 * faceB + 2 * faceC;
 
   // Add translations and informations about the cobblestone
