@@ -70,8 +70,19 @@ switch (solid) {
     geometry = new THREE.BoxGeometry(side, side, side);
     break;
 
+  // Cobblestone
   case "Cobblestone":
     geometry = new THREE.BoxGeometry(sidex, sidey, sidez);
+    break;
+
+  // Sphere
+  case "Sphere":
+    geometry = null;
+    break;
+
+  // Cylinder
+  case "Cylinder":
+    geometry = null;
     break;
 
   // Error
